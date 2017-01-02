@@ -2,16 +2,24 @@ Welcome to the org.fiware.qa.documentation.measurements wiki!
 
 This software module performs data analysis of scraped web pages of the [FIWARE Catalogue](https://catalogue.fiware.org/) to assess their compliance with the [Compliance Guide](https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Working_with_the_FIWARE_catalogue#Guidelines_on_what_to_write).
 
+# Information across component lifecycle
 
-# Development environment
+## Development environment
+
+### Prerequisites
 * Ubuntu, for Java coding Windows as well
 * Eclipse IDE
 * JDK 1.8
 
-
-# Run in a development environment
+### Run in a development environment
 * Checkout this repository
 * Navigate to the class org.fiware.qa.documentation.measurements.Runner and execute it via Eclipse IDE
+
+## Build deployable artefact
+TODO
+
+## Deploy as a service 
+TODO
 
 # Software architecture considerations
 

@@ -15,11 +15,10 @@ This software module performs data analysis of scraped web pages of the [FIWARE 
 * Checkout this repository
 * Navigate to the class org.fiware.qa.documentation.measurements.Runner and execute it via Eclipse IDE
 
-## Build deployable artefact
-TODO
+## Deploy dockerized microservice
+* run build.sh, this should build a Docker image and start the service container (default port 9009)
+* validate service: run smoketest.sh
 
-## Deploy as a service 
-TODO
 
 # Software architecture considerations
 

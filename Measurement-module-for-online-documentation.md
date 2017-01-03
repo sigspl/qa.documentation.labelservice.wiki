@@ -26,10 +26,10 @@ Currently, this software module uses the local text file items.json as input. Ho
 
 RESTful API (in work)
 * (internal) Update internal data representation from the scraper service GET scraper.url/enablers (will get you what you currently find in the items.json)
-* GET logfile/ENABLER-NAME gets logfile for latest measurment (TXT)
-* GET scoring/ENABLER-NAME gets labeling score matrix with labels (CSV) as displayed here
+* GET log/ENABLER-NAME gets logfile for latest measurment (TXT)
+* GET scoring gets overall labeling score matrix with labels (CSV) as displayed here
 https://github.com/sigspl/org.fiware.qa.documentation.measurements/blob/master/enablers_data.csv
-* GET label/ENABLER-NAME gets just the label token for a given Enabler e.g. "A+++"
+* GET label/ENABLER-NAME gets just the computed label token for a given Enabler e.g. "A+++"
 
 
 

@@ -35,6 +35,6 @@ https://github.com/sigspl/org.fiware.qa.documentation.measurements/blob/master/e
 ## Interface with the Scraper module
 
 From the Scraper module, this service acquires on start the recent version of scraped data.
-![](hhttps://murycon.atlassian.net/wiki/download/attachments/61767684/fi-next-qa-documentation-logic-view.png?api=v2&t=1483610659013)
+![](https://murycon.atlassian.net/wiki/download/attachments/61767684/fi-next-qa-documentation-logic-view.png?api=v2&t=1483610659013)
 
 

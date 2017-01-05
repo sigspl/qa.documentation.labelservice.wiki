@@ -25,7 +25,7 @@ This software module performs data analysis of scraped web pages of the [FIWARE 
 Currently, this software module uses the local text file items.json as input. However, the module has Jersey packaging and needs to have a REST interface to exchange data. Currently, we work on the core measurment logic. This module is also thought to be a template for measurements of other types.
 
 ## RESTful API (in work)
-* POST /upload items.json Update internal data representation from the scraper service
+* GET /update Update internal data representation from the scraper service
 * GET log/ENABLER-NAME gets logfile for latest measurment (TXT)
 * GET scoring gets overall labeling score matrix with labels (CSV) as displayed here
 https://github.com/sigspl/org.fiware.qa.documentation.measurements/blob/master/enablers_data.csv
